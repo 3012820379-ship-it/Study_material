@@ -8,4 +8,6 @@ elif bmi>=18.5 and bmi<24:
     advice="normal"
 elif bmi>=24 and bmi<28:
     advice="overweight"
+else:
+    advice="obese"
 print(f"your BMI is{bmi:.1f} , it means you are{advice}.")
